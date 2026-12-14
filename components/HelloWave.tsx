@@ -16,9 +16,7 @@ export function HelloWave() {
 
 
 
-  const rotationAnimation = useSharedValue(0);
 
-main
   useEffect(() => {
     rotationAnimation.value = withRepeat(
       withSequence(withTiming(25, { duration: 175 }), withTiming(0, { duration: 150 })), 
