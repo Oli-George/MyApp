@@ -7,6 +7,7 @@ Nope, nadA a DeCiR aquí...
 Todavia nada importante a decirten.
 
 - One summer night
-- -Me encanta la lengua de Esapnol\*
+- Me encanta la lengua de Esapnol\*
 
-Markup is nice tbh
+> Does this work on MD here too? I got it from WhatsApp
+> Markup is nice tbh
