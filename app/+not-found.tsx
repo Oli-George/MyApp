@@ -14,11 +14,13 @@ export default function NotFoundScreen() {
         <Link href="/" style={styles.link}>
           <ThemedText type="link">I&apos()m changing this text and it will be like this until further notice. I need more inspiration.</ThemedText>
           <ThemedText>Try the link I corrected earlier. How&apos()s it? Does it work??</ThemedText>
+          <ThemedText>Excited to </ThemedText>
         </Link>
       </ThemedView>
 </>
   );
 }
+
 
 
 const styles = StyleSheet.create({

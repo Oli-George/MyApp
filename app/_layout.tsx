@@ -12,9 +12,10 @@ export default function RootLayout() {
   const [loaded] = useFonts({
     SpaceMono: require('../assets/fonts/SpaceMono-Regular.ttf'),
   });
+  const [loaded2] = useFonts({})
 
 
-  if ((!loaded) && (2) ) {
+  if ((!loaded) ) {
       return null; 
   }
 
