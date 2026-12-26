@@ -1,6 +1,6 @@
 import { StyleSheet, Text, type TextProps } from 'react-native';
 import { useThemeColor } from '@/hooks/useThemeColor';
-
+//Almost
 export type ThemedTextProps = TextProps & {
   lightColor?: string;
   darkColor?: string;
